@@ -6,6 +6,7 @@ import { useState, useEffect } from 'react';
 import ProductCard from '@/components/ProductCard';
 import FAQSection from '@/components/FAQSection';
 import Toast from '@/components/Toast';
+import NavidadPopup from '@/components/NavidadPopup';
 import { Product } from '@/lib/products';
 import { getAllProducts } from '@/lib/products-service';
 import { useCart } from '@/lib/cart-context';
@@ -40,6 +41,9 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 pt-6">
+      {/* Pop-up Feliz Navidad (24-dic a 26-dic 6am, Bogotá) */}
+      <NavidadPopup />
+
       {/* Toast Notification */}
       <Toast
         show={showToast}
