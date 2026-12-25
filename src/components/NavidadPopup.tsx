@@ -59,7 +59,7 @@ export default function NavidadPopup() {
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.85, y: 20 }}
                     transition={{ type: 'spring', damping: 22, stiffness: 300 }}
-                    className="relative w-full max-w-sm rounded-[2rem] overflow-hidden shadow-2xl bg-white"
+                    className="relative w-full max-w-xl rounded-[2rem] overflow-hidden shadow-2xl bg-white"
                 >
                     <motion.button
                         whileHover={{ scale: 1.1, rotate: 90 }}
@@ -75,6 +75,8 @@ export default function NavidadPopup() {
                         src="/navidad/feliz-navidad-pajarito.jpg"
                         alt="¡Feliz Navidad! Que en tu hogar la alegría rinda más. — Pajarito"
                         className="w-full h-auto block"
+                        fetchPriority="high"
+                        decoding="async"
                     />
                 </motion.div>
             </div>
